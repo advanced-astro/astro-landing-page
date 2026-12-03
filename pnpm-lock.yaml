@@ -10,7 +10,7 @@ specifiers:
   micromodal: ^0.4.10
   prettier: 2.8.4
   prettier-plugin-astro: ^0.8.0
-  prettier-plugin-tailwindcss: ^0.6.0
+  prettier-plugin-tailwindcss: ^0.8.0
   rimraf: ^4.0.0
   sharp: ^0.31.2
   tailwindcss: ^3.2.4
@@ -32,7 +32,7 @@ devDependencies:
   astro-icon: 0.8.2
   prettier: 2.8.4
   prettier-plugin-astro: 0.8.1
-  prettier-plugin-tailwindcss: 0.6.14_f2otnbzrus5amx67zsgrik6squ
+  prettier-plugin-tailwindcss: 0.8.1_f2otnbzrus5amx67zsgrik6squ
   rimraf: 4.4.1
   tailwindcss-fluid-type: 2.0.7_tailwindcss@3.4.19
 
@@ -2863,9 +2863,9 @@ packages:
       synckit: 0.8.8
     dev: true
 
-  /prettier-plugin-tailwindcss/0.6.14_f2otnbzrus5amx67zsgrik6squ:
-    resolution: {integrity: sha512-pi2e/+ZygeIqntN+vC573BcW5Cve8zUB0SSAGxqpB4f96boZF4M3phPVoOFCeypwkpRYdi7+jQ5YJJUwrkGUAg==}
-    engines: {node: '>=14.21.3'}
+  /prettier-plugin-tailwindcss/0.8.1_f2otnbzrus5amx67zsgrik6squ:
+    resolution: {integrity: sha512-iaFMYqDsE4ffdDkn5qup0j5f2aCEBFZrdrZnvu9QKTlWx/iGPeQ4HHu7b7fCPMxeo9nwQBiOAh2nSypdFYWJkw==}
+    engines: {node: '>=20.19'}
     peerDependencies:
       '@ianvs/prettier-plugin-sort-imports': '*'
       '@prettier/plugin-hermes': '*'
@@ -2877,14 +2877,12 @@ packages:
       prettier: ^3.0
       prettier-plugin-astro: '*'
       prettier-plugin-css-order: '*'
-      prettier-plugin-import-sort: '*'
       prettier-plugin-jsdoc: '*'
       prettier-plugin-marko: '*'
       prettier-plugin-multiline-arrays: '*'
       prettier-plugin-organize-attributes: '*'
       prettier-plugin-organize-imports: '*'
       prettier-plugin-sort-imports: '*'
-      prettier-plugin-style-order: '*'
       prettier-plugin-svelte: '*'
     peerDependenciesMeta:
       '@ianvs/prettier-plugin-sort-imports':
@@ -2905,8 +2903,6 @@ packages:
         optional: true
       prettier-plugin-css-order:
         optional: true
-      prettier-plugin-import-sort:
-        optional: true
       prettier-plugin-jsdoc:
         optional: true
       prettier-plugin-marko:
@@ -2918,8 +2914,6 @@ packages:
       prettier-plugin-organize-imports:
         optional: true
       prettier-plugin-sort-imports:
-        optional: true
-      prettier-plugin-style-order:
         optional: true
       prettier-plugin-svelte:
         optional: true
