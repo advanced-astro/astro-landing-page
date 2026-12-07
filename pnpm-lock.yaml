@@ -9,7 +9,7 @@ specifiers:
   astro-icon: ^0.8.0
   micromodal: ^0.4.10
   prettier: 2.8.4
-  prettier-plugin-astro: ^0.8.0
+  prettier-plugin-astro: ^0.14.0
   prettier-plugin-tailwindcss: ^0.6.0
   rimraf: ^4.0.0
   sharp: ^0.31.2
@@ -31,8 +31,8 @@ devDependencies:
   astro: 1.9.2
   astro-icon: 0.8.2
   prettier: 2.8.4
-  prettier-plugin-astro: 0.8.1
-  prettier-plugin-tailwindcss: 0.6.14_f2otnbzrus5amx67zsgrik6squ
+  prettier-plugin-astro: 0.14.1
+  prettier-plugin-tailwindcss: 0.6.14_2gwxj3aprjhdqmvdcm7jitp7mq
   rimraf: 4.4.1
   tailwindcss-fluid-type: 2.0.7_tailwindcss@3.4.19
 
@@ -49,8 +49,8 @@ packages:
   /@astrojs/compiler/0.31.4:
     resolution: {integrity: sha512-6bBFeDTtPOn4jZaiD3p0f05MEGQL9pw2Zbfj546oFETNmjJFWO3nzHz6/m+P53calknCvyVzZ5YhoBLIvzn5iw==}
 
-  /@astrojs/compiler/1.8.2:
-    resolution: {integrity: sha512-o/ObKgtMzl8SlpIdzaxFnt7SATKPxu4oIP/1NL+HDJRzxfJcAkOTAb/ZKMRyULbz4q+1t2/DAebs2Z1QairkZw==}
+  /@astrojs/compiler/2.13.1:
+    resolution: {integrity: sha512-f3FN83d2G/v32ipNClRKgYv30onQlMZX1vCeZMjPsMMPl1mDpmbl0+N5BYo4S/ofzqJyS5hvwacEo0CCVDn/Qg==}
     dev: true
 
   /@astrojs/image/0.14.1_astro@1.9.2+sharp@0.31.3:
@@ -2844,6 +2844,15 @@ packages:
       path-exists: 4.0.0
       which-pm: 2.2.0
 
+  /prettier-plugin-astro/0.14.1:
+    resolution: {integrity: sha512-RiBETaaP9veVstE4vUwSIcdATj6dKmXljouXc/DDNwBSPTp8FRkLGDSGFClKsAFeeg+13SB0Z1JZvbD76bigJw==}
+    engines: {node: ^14.15.0 || >=16.0.0}
+    dependencies:
+      '@astrojs/compiler': 2.13.1
+      prettier: 3.10.2
+      sass-formatter: 0.7.9
+    dev: true
+
   /prettier-plugin-astro/0.7.2:
     resolution: {integrity: sha512-mmifnkG160BtC727gqoimoxnZT/dwr8ASxpoGGl6EHevhfblSOeu+pwH1LAm5Qu1MynizktztFujHHaijLCkww==}
     engines: {node: ^14.15.0 || >=16.0.0, pnpm: '>=7.14.0'}
@@ -2853,17 +2862,7 @@ packages:
       sass-formatter: 0.7.9
       synckit: 0.8.8
 
-  /prettier-plugin-astro/0.8.1:
-    resolution: {integrity: sha512-lJ/mG/Lz/ccSwNtwqpFS126mtMVzFVyYv0ddTF9wqwrEG4seECjKDAyw/oGv915rAcJi8jr89990nqfpmG+qdg==}
-    engines: {node: ^14.15.0 || >=16.0.0, pnpm: '>=7.14.0'}
-    dependencies:
-      '@astrojs/compiler': 1.8.2
-      prettier: 2.8.4
-      sass-formatter: 0.7.9
-      synckit: 0.8.8
-    dev: true
-
-  /prettier-plugin-tailwindcss/0.6.14_f2otnbzrus5amx67zsgrik6squ:
+  /prettier-plugin-tailwindcss/0.6.14_2gwxj3aprjhdqmvdcm7jitp7mq:
     resolution: {integrity: sha512-pi2e/+ZygeIqntN+vC573BcW5Cve8zUB0SSAGxqpB4f96boZF4M3phPVoOFCeypwkpRYdi7+jQ5YJJUwrkGUAg==}
     engines: {node: '>=14.21.3'}
     peerDependencies:
@@ -2925,13 +2924,19 @@ packages:
         optional: true
     dependencies:
       prettier: 2.8.4
-      prettier-plugin-astro: 0.8.1
+      prettier-plugin-astro: 0.14.1
     dev: true
 
   /prettier/2.8.4:
     resolution: {integrity: sha512-vIS4Rlc2FNh0BySk3Wkd6xmwxB0FpOndW5fisM5H8hsZSxU2VWVB5CWIkIjWvrHjIhxk2g3bfMKM87zNTrZddw==}
     engines: {node: '>=10.13.0'}
     hasBin: true
+
+  /prettier/3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+    engines: {node: '>=14'}
+    hasBin: true
+    dev: true
 
   /prismjs/1.30.0:
     resolution: {integrity: sha512-DEvV2ZF2r2/63V+tK8hQvrR2ZGn10srHbXviTlcv7Kpzw8jWiNTqbVgjO3IY8RxrrOUF8VPMQQFysYYYv0YZxw==}
