@@ -3,7 +3,7 @@ lockfileVersion: 5.4
 specifiers:
   '@astrojs/image': ^0.14.0
   '@astrojs/tailwind': ^3.0.0
-  '@fontsource/inter': ^4.5.14
+  '@fontsource/inter': ^5.0.0
   '@types/micromodal': ^0.3.3
   astro: ^1.6.11
   astro-icon: ^0.8.0
@@ -19,7 +19,7 @@ specifiers:
 
 dependencies:
   '@astrojs/image': 0.14.1_astro@1.9.2+sharp@0.31.3
-  '@fontsource/inter': 4.5.15
+  '@fontsource/inter': 5.3.2
   micromodal: 0.4.10
   sharp: 0.31.3
   tailwindcss: 3.4.19
@@ -374,8 +374,8 @@ packages:
     requiresBuild: true
     optional: true
 
-  /@fontsource/inter/4.5.15:
-    resolution: {integrity: sha512-FzleM9AxZQK2nqsTDtBiY0PMEVWvnKnuu2i09+p6DHvrHsuucoV2j0tmw+kAT3L4hvsLdAIDv6MdGehsPIdT+Q==}
+  /@fontsource/inter/5.3.2:
+    resolution: {integrity: sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w==}
     dev: false
 
   /@jridgewell/gen-mapping/0.3.13:
